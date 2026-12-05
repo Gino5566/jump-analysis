@@ -1,0 +1,7 @@
+# 第一次 pip install 成功後,用 pip freeze 把實際版本鎖進這個檔,
+# 讓兩台電腦的環境一致。
+mediapipe
+opencv-python
+numpy
+scipy
+pytest

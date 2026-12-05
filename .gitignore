@@ -1,0 +1,22 @@
+# 測試影片不進 repo(含使用者本人)
+prototype/videos/*
+!prototype/videos/.gitkeep
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Android(階段 1 起適用)
+local.properties
+*.keystore
+*.jks
+.gradle/
+build/
+.idea/
+
+# 作業系統
+Thumbs.db
+.DS_Store
