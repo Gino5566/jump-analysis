@@ -18,7 +18,7 @@
 
 | 項目 | 版本 |
 | --- | --- |
-| Python | 3.12(階段 0) |
+| Python | 3.13.5(暫定;若 MediaPipe 不支援 3.13 則改 3.12,見 PROGRESS.md) |
 | Android Studio | 待階段 1 補上 |
 | Android SDK | 待階段 1 補上 |
 
